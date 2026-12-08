@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "title": "Georgian (ქართული) Through the CEFR: A One-Year Plan",
+  "archive": {
+    "name": "georgian_learning_all.zip",
+    "originalSha256": "0c0bb5e1bc8b130fd68792ee75bfbf3758cf00552f42eb89a88471641af51c86"
+  },
+  "sourceFiles": {
+    "georgian_cefr_plan.md": "86ea41939d7c985a4ceab9916ecc2b3dc6624459c6d36589e3ae1e4785933c0c",
+    "georgian_vocab/georgian_top100_adjectives.csv": "a02e2a50136594ff4be87d0d3dd5decac315300eaeff0faf774f267826da5f50",
+    "georgian_vocab/georgian_top100_nouns.csv": "714e9539ba1e306bb5e86ff97957d02c8606563d32bd33ee037bd721a6818e1b",
+    "georgian_vocab/georgian_top100_verbs.csv": "8257f1ed791c16f9d40be448f3a1801d496948ed79729378708d5de300032d22"
+  },
+  "provenance": {
+    "kind": "provided",
+    "sourceId": "georgian-learning-all-v1",
+    "file": "georgian_cefr_plan.md"
+  },
+  "plannedWeeks": 52,
+  "sections": [
+    {
+      "part": 1,
+      "heading": "The CEFR in detail"
+    },
+    {
+      "part": 2,
+      "heading": "Georgian grammar mapped to the CEFR"
+    },
+    {
+      "part": 3,
+      "heading": "One-year learning structure (52 weeks)"
+    },
+    {
+      "part": 4,
+      "heading": "Quarter 1, week by week (A1)"
+    },
+    {
+      "part": 5,
+      "heading": "Month 1, vocabulary and example sentences"
+    }
+  ],
+  "months": [
+    {
+      "month": 1,
+      "quarter": "Q1 (A1)",
+      "target": "Pre-A1 → A1",
+      "grammarMarkdown": "Script, sounds, copula, nouns, plurals, possessives, numbers 1–100, present tense, dative object, inversion verbs (have, want, like, love)",
+      "tasks": "Read and write Mkhedruli. Introduce yourself. Talk about family and food. Order in a café.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 1
+      }
+    },
+    {
+      "month": 2,
+      "quarter": "Q1 (A1)",
+      "target": "A1",
+      "grammarMarkdown": "Genitive, instrumental, adverbial. Postpositions. Time. Motion verbs (present). Object markers. Version vowel intro. Adjective agreement. Comparatives",
+      "tasks": "Directions, transport, shopping, describing places and people",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 2
+      }
+    },
+    {
+      "month": 3,
+      "quarter": "Q1 (A1)",
+      "target": "A1 → A2 entry",
+      "grammarMarkdown": "Future (preverbs). Imperfect. Aorist intro (intransitives, then transitives with **ergative**). Imperative",
+      "tasks": "Making plans. Weather. Describing your past weekend. Short emails.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 3
+      }
+    },
+    {
+      "month": 4,
+      "quarter": "Q2 (A2)",
+      "target": "A2",
+      "grammarMarkdown": "Aorist of all verb classes in depth. Optative with უნდა unda (must) and მინდა რომ minda rom (I want to). Irregular verbs (go, come, say, give, bring)",
+      "tasks": "Telling stories. Obligations. Travel and hotels.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 4
+      }
+    },
+    {
+      "month": 5,
+      "quarter": "Q2 (A2)",
+      "target": "A2",
+      "grammarMarkdown": "Full object-marker system. Version vowels (subjective ი-, objective უ-). Indirect objects. Relative clauses (რომელიც romelits, ვინც vints, სადაც sadats)",
+      "tasks": "Giving gifts, favours, describing people. Simple mediation: explain a menu to a friend.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 5
+      }
+    },
+    {
+      "month": 6,
+      "quarter": "Q2 (A2)",
+      "target": "A2+",
+      "grammarMarkdown": "Class 3 (medial) verbs. Class 4 inversion verbs in all series I tenses. Superlatives. Time and conditional clauses with თუ tu",
+      "tasks": "Health and the doctor, emotions, hobbies. A2 self-assessment.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 6
+      }
+    },
+    {
+      "month": 7,
+      "quarter": "Q3 (B1)",
+      "target": "B1 entry",
+      "grammarMarkdown": "**Series III**: perfect (evidential) with dative subject. Pluperfect.",
+      "tasks": "Talking about experiences (\"I have been to…\"), reported news",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 7
+      }
+    },
+    {
+      "month": 8,
+      "quarter": "Q3 (B1)",
+      "target": "B1",
+      "grammarMarkdown": "Passives (3 types). Participles. Masdar (verbal noun)",
+      "tasks": "Reading news headlines, describing processes and recipes",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 8
+      }
+    },
+    {
+      "month": 9,
+      "quarter": "Q3 (B1)",
+      "target": "B1",
+      "grammarMarkdown": "Conditionals (real and unreal). Causatives. Reported speech with -ო -o and -თქო -tko",
+      "tasks": "Opinions, hypotheticals, retelling conversations, informal letters",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 9
+      }
+    },
+    {
+      "month": 10,
+      "quarter": "Q4 (B1+/B2 foundations)",
+      "target": "B1+",
+      "grammarMarkdown": "Perfect subjunctive. Full irregular verb review. Aspect nuances of preverbs",
+      "tasks": "Debates on familiar topics, film and TV reception",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 10
+      }
+    },
+    {
+      "month": 11,
+      "quarter": "Q4 (B1+/B2 foundations)",
+      "target": "B1+",
+      "grammarMarkdown": "Complex subordination. Participial clauses. Formal register and letters",
+      "tasks": "Formal emails, presentations, summarising articles (mediation)",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 11
+      }
+    },
+    {
+      "month": 12,
+      "quarter": "Q4 (B1+/B2 foundations)",
+      "target": "B1+ → B2",
+      "grammarMarkdown": "Consolidation of every screeve across all 4 verb classes. Idioms and proverbs",
+      "tasks": "Supra toasts, a 5-minute talk, B1 mock exam, plan for year 2",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 3,
+        "month": 12
+      }
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "theme": "Hello, Georgia",
+      "grammarMarkdown": "Mkhedruli alphabet and sounds. Personal pronouns. Copula ვარ/ხარ/არის var/khar/aris and enclitic -ა -a. Yes/no questions by intonation",
+      "outcome": "Greet, introduce yourself, say who someone is",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 1
+      }
+    },
+    {
+      "week": 2,
+      "theme": "My family, my things",
+      "grammarMarkdown": "Nouns in nominative. Plural -ებ-. Possessives (ჩემი chemi…). Kinship with suffixed possessive (დედაჩემი dedachemi). Demonstratives. Adjectives. Numbers 1–20. Singular noun after numbers",
+      "outcome": "Describe family, objects and rooms; count",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 2
+      }
+    },
+    {
+      "week": 3,
+      "theme": "My day",
+      "grammarMarkdown": "Present tense (series I) of regular verbs. Person markers ვ- v- / Ø / -ს -s, plural -თ -t / -ენ -en. Thematic suffixes. **Dative** for direct objects. Locative -ში -shi. Negation არ ar. Question words",
+      "outcome": "Talk about daily activities, work and study",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 3
+      }
+    },
+    {
+      "week": 4,
+      "theme": "Food and likes",
+      "grammarMarkdown": "**Inversion verbs**: მაქვს makvs / მყავს mq'avs, მინდა minda, მიყვარს miq'vars, მომწონს momts'ons (dative subject). Object markers მ- m-, გ- g-, Ø, გვ- gv-. Numbers 21–100. Prices and age",
+      "outcome": "Order food, say what you have, want and like; prices; age",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 4
+      }
+    },
+    {
+      "week": 5,
+      "theme": "Around town",
+      "grammarMarkdown": "Genitive -ის -is. Postpositions -ზე -ze (on), -თან -tan (at/with), -თვის -tvis (for), -დან -dan (from). Telling time",
+      "outcome": "Ask where places are; tell time",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 5
+      }
+    },
+    {
+      "week": 6,
+      "theme": "Getting around",
+      "grammarMarkdown": "Motion verbs (present): მივდივარ mivdivar (I go), მოვდივარ movdivar (I come), დავდივარ davdivar (I go regularly). მი-/მო- for direction. Instrumental -ით -it (by bus)",
+      "outcome": "Directions, transport, \"I'm going to…\"",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 6
+      }
+    },
+    {
+      "week": 7,
+      "theme": "Talking to people",
+      "grammarMarkdown": "Object markers in full (მ- m-, გ- g-, გვ- gv-, ჰ-/ს- h-/s-). Indirect objects with უ- u- version (ვუწერ vuts'er, \"I write to him\"). Verb ვეუბნები veubnebi (I tell)",
+      "outcome": "Phone calls, messaging, asking for help",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 7
+      }
+    },
+    {
+      "week": 8,
+      "theme": "Shopping and describing",
+      "grammarMarkdown": "Adjective declension with nouns. Comparative უფრო upro. Colours. Clothing. **A1 checkpoint review**",
+      "outcome": "Buy clothes, compare items, describe people",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 8
+      }
+    },
+    {
+      "week": 9,
+      "theme": "Plans",
+      "grammarMarkdown": "**Future** with preverbs (და-, გა-, მო-, შე-, ა-, წა-…). Days of week, months, seasons. Weather verbs (წვიმს ts'vims, \"it rains\")",
+      "outcome": "Make plans, talk about the weather and the calendar",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 9
+      }
+    },
+    {
+      "week": 10,
+      "theme": "When I was young",
+      "grammarMarkdown": "**Imperfect** (ვწერდი vts'erdi, \"I was writing / I used to write\"). ვიყავი viq'avi (I was). Time expressions",
+      "outcome": "Describe past habits and situations",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 10
+      }
+    },
+    {
+      "week": 11,
+      "theme": "Where did you go?",
+      "grammarMarkdown": "**Aorist of intransitive verbs** (subject stays nominative): მივედი mivedi (I went), მოვედი movedi (I came), დავბრუნდი davbrundi (I returned). Yesterday and last week",
+      "outcome": "Tell where you went and when",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 11
+      }
+    },
+    {
+      "week": 12,
+      "theme": "What did you do?",
+      "grammarMarkdown": "**Aorist of transitive verbs + ergative** (-მა -ma / -მ -m): მე დავწერე me davts'ere (I wrote), ნინომ დაწერა ninom dats'era (Nino wrote). **Imperative** = aorist 2nd person (დაწერე! dats'ere!, \"write!\")",
+      "outcome": "Narrate a simple past event, give instructions",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 12
+      }
+    },
+    {
+      "week": 13,
+      "theme": "Review and project",
+      "grammarMarkdown": "Consolidation: present / future / imperfect / aorist and the case shift. Error clinic",
+      "outcome": "Project: a 2-minute talk and a 120-word text \"About me and my last weekend\". A1 self-assessment.",
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 4,
+        "week": 13
+      }
+    }
+  ],
+  "packets": [
+    {
+      "week": 1,
+      "theme": "Hello, Georgia",
+      "vocabulary": [
+        {
+          "record": 1,
+          "georgian": "გამარჯობა",
+          "transliteration": "gamarjoba",
+          "english": "hello"
+        },
+        {
+          "record": 2,
+          "georgian": "გაგიმარჯოს",
+          "transliteration": "gagimarjos",
+          "english": "hello (reply)"
+        },
+        {
+          "record": 3,
+          "georgian": "დილა მშვიდობისა",
+          "transliteration": "dila mshvidobisa",
+          "english": "good morning"
+        },
+        {
+          "record": 4,
+          "georgian": "საღამო მშვიდობისა",
+          "transliteration": "saghamo mshvidobisa",
+          "english": "good evening"
+        },
+        {
+          "record": 5,
+          "georgian": "ნახვამდის",
+          "transliteration": "nakhvamdis",
+          "english": "goodbye"
+        },
+        {
+          "record": 6,
+          "georgian": "მადლობა",
+          "transliteration": "madloba",
+          "english": "thank you"
+        },
+        {
+          "record": 7,
+          "georgian": "არაფრის",
+          "transliteration": "arapris",
+          "english": "you're welcome"
+        },
+        {
+          "record": 8,
+          "georgian": "კი / დიახ",
+          "transliteration": "k'i / diakh",
+          "english": "yes (informal / formal)"
+        },
+        {
+          "record": 9,
+          "georgian": "არა",
+          "transliteration": "ara",
+          "english": "no"
+        },
+        {
+          "record": 10,
+          "georgian": "ბოდიში",
+          "transliteration": "bodishi",
+          "english": "sorry, excuse me"
+        },
+        {
+          "record": 11,
+          "georgian": "გთხოვთ",
+          "transliteration": "gtkhovt",
+          "english": "please (formal)"
+        },
+        {
+          "record": 12,
+          "georgian": "ინებეთ",
+          "transliteration": "inebet",
+          "english": "here you are"
+        },
+        {
+          "record": 13,
+          "georgian": "მე",
+          "transliteration": "me",
+          "english": "I"
+        },
+        {
+          "record": 14,
+          "georgian": "შენ",
+          "transliteration": "shen",
+          "english": "you (singular, informal)"
+        },
+        {
+          "record": 15,
+          "georgian": "ის",
+          "transliteration": "is",
+          "english": "he, she, it; that"
+        },
+        {
+          "record": 16,
+          "georgian": "ჩვენ",
+          "transliteration": "chven",
+          "english": "we"
+        },
+        {
+          "record": 17,
+          "georgian": "თქვენ",
+          "transliteration": "tkven",
+          "english": "you (plural or polite)"
+        },
+        {
+          "record": 18,
+          "georgian": "ისინი",
+          "transliteration": "isini",
+          "english": "they"
+        },
+        {
+          "record": 19,
+          "georgian": "ეს",
+          "transliteration": "es",
+          "english": "this"
+        },
+        {
+          "record": 20,
+          "georgian": "ვინ",
+          "transliteration": "vin",
+          "english": "who"
+        },
+        {
+          "record": 21,
+          "georgian": "რა",
+          "transliteration": "ra",
+          "english": "what"
+        },
+        {
+          "record": 22,
+          "georgian": "როგორ",
+          "transliteration": "rogor",
+          "english": "how"
+        },
+        {
+          "record": 23,
+          "georgian": "კარგად",
+          "transliteration": "k'argad",
+          "english": "well"
+        },
+        {
+          "record": 24,
+          "georgian": "კარგი",
+          "transliteration": "k'argi",
+          "english": "good"
+        },
+        {
+          "record": 25,
+          "georgian": "ცუდი",
+          "transliteration": "tsudi",
+          "english": "bad"
+        },
+        {
+          "record": 26,
+          "georgian": "კაცი",
+          "transliteration": "k'atsi",
+          "english": "man"
+        },
+        {
+          "record": 27,
+          "georgian": "ქალი",
+          "transliteration": "kali",
+          "english": "woman"
+        },
+        {
+          "record": 28,
+          "georgian": "ბავშვი",
+          "transliteration": "bavshvi",
+          "english": "child"
+        },
+        {
+          "record": 29,
+          "georgian": "მეგობარი",
+          "transliteration": "megobari",
+          "english": "friend"
+        },
+        {
+          "record": 30,
+          "georgian": "სტუდენტი",
+          "transliteration": "st'udent'i",
+          "english": "student"
+        },
+        {
+          "record": 31,
+          "georgian": "მასწავლებელი",
+          "transliteration": "masts'avlebeli",
+          "english": "teacher"
+        },
+        {
+          "record": 32,
+          "georgian": "საქართველო",
+          "transliteration": "sakartvelo",
+          "english": "Georgia"
+        },
+        {
+          "record": 33,
+          "georgian": "ქართველი",
+          "transliteration": "kartveli",
+          "english": "a Georgian (person)"
+        },
+        {
+          "record": 34,
+          "georgian": "ქართული",
+          "transliteration": "kartuli",
+          "english": "Georgian (language, adjective)"
+        },
+        {
+          "record": 35,
+          "georgian": "წიგნი",
+          "transliteration": "ts'igni",
+          "english": "book"
+        }
+      ],
+      "examples": [
+        {
+          "record": 1,
+          "source": "გამარჯობა! როგორ ხარ? — Gamarjoba! Rogor khar? — Hello! How are you?"
+        },
+        {
+          "record": 2,
+          "source": "კარგად, მადლობა. შენ? — K'argad, madloba. Shen? — Fine, thanks. You?"
+        },
+        {
+          "record": 3,
+          "source": "მე სტუდენტი ვარ. — Me st'udent'i var. — I am a student."
+        },
+        {
+          "record": 4,
+          "source": "შენ ვინ ხარ? — Shen vin khar? — Who are you?"
+        },
+        {
+          "record": 5,
+          "source": "მე ნინო ვარ. — Me nino var. — I'm Nino."
+        },
+        {
+          "record": 6,
+          "source": "ის მასწავლებელია. — Is masts'avlebelia. — He/She is a teacher."
+        },
+        {
+          "record": 7,
+          "source": "ჩვენ სტუდენტები ვართ. — Chven st'udent'ebi vart. — We are students."
+        },
+        {
+          "record": 8,
+          "source": "თქვენ ქართველი ხართ? — Tkven kartveli khart? — Are you Georgian? (polite)"
+        },
+        {
+          "record": 9,
+          "source": "არა, მე ქართველი არ ვარ. — Ara, me kartveli ar var. — No, I'm not Georgian."
+        },
+        {
+          "record": 10,
+          "source": "რა არის ეს? — ეს წიგნია. — Ra aris es? — Es ts'ignia. — What is this? — It's a book."
+        },
+        {
+          "record": 11,
+          "source": "ეს ქართული წიგნია. — Es kartuli ts'ignia. — This is a Georgian book."
+        },
+        {
+          "record": 12,
+          "source": "ის კარგი მეგობარია. — Is k'argi megobaria. — He/She is a good friend."
+        },
+        {
+          "record": 13,
+          "source": "ბოდიში! — არაფერი. — Bodishi! — Araperi. — Sorry! — No problem."
+        },
+        {
+          "record": 14,
+          "source": "დიდი მადლობა! — არაფრის. — Didi madloba! — Arapris. — Thank you very much! — You're welcome."
+        }
+      ],
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 5,
+        "week": 1
+      }
+    },
+    {
+      "week": 2,
+      "theme": "My family, my things",
+      "vocabulary": [
+        {
+          "record": 1,
+          "georgian": "ოჯახი",
+          "transliteration": "ojakhi",
+          "english": "family"
+        },
+        {
+          "record": 2,
+          "georgian": "დედა",
+          "transliteration": "deda",
+          "english": "mother"
+        },
+        {
+          "record": 3,
+          "georgian": "მამა",
+          "transliteration": "mama",
+          "english": "father"
+        },
+        {
+          "record": 4,
+          "georgian": "და",
+          "transliteration": "da",
+          "english": "sister; also \"and\""
+        },
+        {
+          "record": 5,
+          "georgian": "ძმა",
+          "transliteration": "dzma",
+          "english": "brother"
+        },
+        {
+          "record": 6,
+          "georgian": "შვილი",
+          "transliteration": "shvili",
+          "english": "child (son/daughter)"
+        },
+        {
+          "record": 7,
+          "georgian": "ბებია",
+          "transliteration": "bebia",
+          "english": "grandmother"
+        },
+        {
+          "record": 8,
+          "georgian": "ბაბუა",
+          "transliteration": "babua",
+          "english": "grandfather"
+        },
+        {
+          "record": 9,
+          "georgian": "ცოლი",
+          "transliteration": "tsoli",
+          "english": "wife"
+        },
+        {
+          "record": 10,
+          "georgian": "ქმარი",
+          "transliteration": "kmari",
+          "english": "husband"
+        },
+        {
+          "record": 11,
+          "georgian": "სახლი",
+          "transliteration": "sakhli",
+          "english": "house, home"
+        },
+        {
+          "record": 12,
+          "georgian": "ოთახი",
+          "transliteration": "otakhi",
+          "english": "room"
+        },
+        {
+          "record": 13,
+          "georgian": "მაგიდა",
+          "transliteration": "magida",
+          "english": "table"
+        },
+        {
+          "record": 14,
+          "georgian": "სკამი",
+          "transliteration": "sk'ami",
+          "english": "chair"
+        },
+        {
+          "record": 15,
+          "georgian": "კარი",
+          "transliteration": "k'ari",
+          "english": "door"
+        },
+        {
+          "record": 16,
+          "georgian": "ფანჯარა",
+          "transliteration": "panjara",
+          "english": "window"
+        },
+        {
+          "record": 17,
+          "georgian": "ტელეფონი",
+          "transliteration": "t'eleponi",
+          "english": "phone"
+        },
+        {
+          "record": 18,
+          "georgian": "ჩემი",
+          "transliteration": "chemi",
+          "english": "my"
+        },
+        {
+          "record": 19,
+          "georgian": "შენი",
+          "transliteration": "sheni",
+          "english": "your (singular)"
+        },
+        {
+          "record": 20,
+          "georgian": "მისი",
+          "transliteration": "misi",
+          "english": "his, her"
+        },
+        {
+          "record": 21,
+          "georgian": "ჩვენი",
+          "transliteration": "chveni",
+          "english": "our"
+        },
+        {
+          "record": 22,
+          "georgian": "თქვენი",
+          "transliteration": "tkveni",
+          "english": "your (plural or polite)"
+        },
+        {
+          "record": 23,
+          "georgian": "მათი",
+          "transliteration": "mati",
+          "english": "their"
+        },
+        {
+          "record": 24,
+          "georgian": "დიდი",
+          "transliteration": "didi",
+          "english": "big"
+        },
+        {
+          "record": 25,
+          "georgian": "პატარა",
+          "transliteration": "p'at'ara",
+          "english": "small"
+        },
+        {
+          "record": 26,
+          "georgian": "ახალი",
+          "transliteration": "akhali",
+          "english": "new"
+        },
+        {
+          "record": 27,
+          "georgian": "ძველი",
+          "transliteration": "dzveli",
+          "english": "old (things)"
+        },
+        {
+          "record": 28,
+          "georgian": "ლამაზი",
+          "transliteration": "lamazi",
+          "english": "beautiful"
+        },
+        {
+          "record": 29,
+          "georgian": "აქ",
+          "transliteration": "ak",
+          "english": "here"
+        },
+        {
+          "record": 30,
+          "georgian": "იქ",
+          "transliteration": "ik",
+          "english": "there"
+        },
+        {
+          "record": 31,
+          "georgian": "სად",
+          "transliteration": "sad",
+          "english": "where"
+        },
+        {
+          "record": 32,
+          "georgian": "ერთი, ორი, სამი, ოთხი, ხუთი",
+          "transliteration": "erti, ori, sami, otkhi, khuti",
+          "english": "1, 2, 3, 4, 5"
+        },
+        {
+          "record": 33,
+          "georgian": "ექვსი, შვიდი, რვა, ცხრა, ათი",
+          "transliteration": "ekvsi, shvidi, rva, tskhra, ati",
+          "english": "6, 7, 8, 9, 10"
+        },
+        {
+          "record": 34,
+          "georgian": "თერთმეტი, თორმეტი, ცამეტი, თოთხმეტი, თხუთმეტი",
+          "transliteration": "tertmet'i, tormet'i, tsamet'i, totkhmet'i, tkhutmet'i",
+          "english": "11, 12, 13, 14, 15"
+        },
+        {
+          "record": 35,
+          "georgian": "თექვსმეტი, ჩვიდმეტი, თვრამეტი, ცხრამეტი, ოცი",
+          "transliteration": "tekvsmet'i, chvidmet'i, tvramet'i, tskhramet'i, otsi",
+          "english": "16, 17, 18, 19, 20"
+        }
+      ],
+      "examples": [
+        {
+          "record": 1,
+          "source": "ეს ჩემი ოჯახია. — Es chemi ojakhia. — This is my family."
+        },
+        {
+          "record": 2,
+          "source": "ეს დედაჩემია, ის კი მამაჩემია. — Es dedachemia, is k'i mamachemia. — This is my mother, and that is my father."
+        },
+        {
+          "record": 3,
+          "source": "ჩემი ძმა სტუდენტია. — Chemi dzma st'udent'ia. — My brother is a student."
+        },
+        {
+          "record": 4,
+          "source": "სახლი დიდია, ოთახი კი პატარაა. — Sakhli didia, otakhi k'i p'at'araa. — The house is big, but the room is small."
+        },
+        {
+          "record": 5,
+          "source": "აქ ორი სკამია. — Ak ori sk'amia. — There are two chairs here. *(singular after a number)*"
+        },
+        {
+          "record": 6,
+          "source": "ეს წიგნები ახალია. — Es ts'ignebi akhalia. — These books are new."
+        },
+        {
+          "record": 7,
+          "source": "შენი ტელეფონი სად არის? — Sheni t'eleponi sad aris? — Where is your phone?"
+        },
+        {
+          "record": 8,
+          "source": "ჩემი ტელეფონი იქ არის. — Chemi t'eleponi ik aris. — My phone is over there."
+        },
+        {
+          "record": 9,
+          "source": "მათი სახლი ძველი და ლამაზია. — Mati sakhli dzveli da lamazia. — Their house is old and beautiful."
+        },
+        {
+          "record": 10,
+          "source": "ბებია და ბაბუა აქ არიან. — Bebia da babua ak arian. — Grandma and grandpa are here."
+        },
+        {
+          "record": 11,
+          "source": "ეს თქვენი ოთახია? — Es tkveni otakhia? — Is this your room?"
+        },
+        {
+          "record": 12,
+          "source": "ჩემი და მასწავლებელია. — Chemi da masts'avlebelia. — My sister is a teacher."
+        }
+      ],
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 5,
+        "week": 2
+      }
+    },
+    {
+      "week": 3,
+      "theme": "My day",
+      "vocabulary": [
+        {
+          "record": 1,
+          "georgian": "ვწერ",
+          "transliteration": "vts'er",
+          "english": "I write"
+        },
+        {
+          "record": 2,
+          "georgian": "ვკითხულობ",
+          "transliteration": "vk'itkhulob",
+          "english": "I read"
+        },
+        {
+          "record": 3,
+          "georgian": "ვაკეთებ",
+          "transliteration": "vak'eteb",
+          "english": "I do, I make"
+        },
+        {
+          "record": 4,
+          "georgian": "ვსვამ",
+          "transliteration": "vsvam",
+          "english": "I drink"
+        },
+        {
+          "record": 5,
+          "georgian": "ვჭამ",
+          "transliteration": "vch'am",
+          "english": "I eat"
+        },
+        {
+          "record": 6,
+          "georgian": "ვლაპარაკობ",
+          "transliteration": "vlap'arak'ob",
+          "english": "I speak"
+        },
+        {
+          "record": 7,
+          "georgian": "ვსწავლობ",
+          "transliteration": "vsts'avlob",
+          "english": "I study, I learn"
+        },
+        {
+          "record": 8,
+          "georgian": "ვმუშაობ",
+          "transliteration": "vmushaob",
+          "english": "I work"
+        },
+        {
+          "record": 9,
+          "georgian": "ვცხოვრობ",
+          "transliteration": "vtskhovrob",
+          "english": "I live"
+        },
+        {
+          "record": 10,
+          "georgian": "ვხედავ",
+          "transliteration": "vkhedav",
+          "english": "I see"
+        },
+        {
+          "record": 11,
+          "georgian": "ვუყურებ",
+          "transliteration": "vuq'ureb",
+          "english": "I watch"
+        },
+        {
+          "record": 12,
+          "georgian": "წყალი",
+          "transliteration": "ts'q'ali",
+          "english": "water"
+        },
+        {
+          "record": 13,
+          "georgian": "ყავა",
+          "transliteration": "q'ava",
+          "english": "coffee"
+        },
+        {
+          "record": 14,
+          "georgian": "ჩაი",
+          "transliteration": "chai",
+          "english": "tea"
+        },
+        {
+          "record": 15,
+          "georgian": "პური",
+          "transliteration": "p'uri",
+          "english": "bread"
+        },
+        {
+          "record": 16,
+          "georgian": "ღვინო",
+          "transliteration": "ghvino",
+          "english": "wine"
+        },
+        {
+          "record": 17,
+          "georgian": "საჭმელი",
+          "transliteration": "sach'meli",
+          "english": "food"
+        },
+        {
+          "record": 18,
+          "georgian": "სამსახური",
+          "transliteration": "samsakhuri",
+          "english": "job, workplace"
+        },
+        {
+          "record": 19,
+          "georgian": "სკოლა",
+          "transliteration": "sk'ola",
+          "english": "school"
+        },
+        {
+          "record": 20,
+          "georgian": "უნივერსიტეტი",
+          "transliteration": "universit'et'i",
+          "english": "university"
+        },
+        {
+          "record": 21,
+          "georgian": "ქალაქი",
+          "transliteration": "kalaki",
+          "english": "city"
+        },
+        {
+          "record": 22,
+          "georgian": "ენა",
+          "transliteration": "ena",
+          "english": "language; tongue"
+        },
+        {
+          "record": 23,
+          "georgian": "ტელევიზორი",
+          "transliteration": "t'elevizori",
+          "english": "TV"
+        },
+        {
+          "record": 24,
+          "georgian": "დღეს",
+          "transliteration": "dghes",
+          "english": "today"
+        },
+        {
+          "record": 25,
+          "georgian": "ახლა",
+          "transliteration": "akhla",
+          "english": "now"
+        },
+        {
+          "record": 26,
+          "georgian": "ყოველდღე",
+          "transliteration": "q'oveldghe",
+          "english": "every day"
+        },
+        {
+          "record": 27,
+          "georgian": "დილით",
+          "transliteration": "dilit",
+          "english": "in the morning"
+        },
+        {
+          "record": 28,
+          "georgian": "საღამოს",
+          "transliteration": "saghamos",
+          "english": "in the evening"
+        },
+        {
+          "record": 29,
+          "georgian": "როდის",
+          "transliteration": "rodis",
+          "english": "when"
+        },
+        {
+          "record": 30,
+          "georgian": "რატომ",
+          "transliteration": "rat'om",
+          "english": "why"
+        },
+        {
+          "record": 31,
+          "georgian": "რას",
+          "transliteration": "ras",
+          "english": "what (as object)"
+        },
+        {
+          "record": 32,
+          "georgian": "არ",
+          "transliteration": "ar",
+          "english": "not"
+        },
+        {
+          "record": 33,
+          "georgian": "ძალიან",
+          "transliteration": "dzalian",
+          "english": "very"
+        },
+        {
+          "record": 34,
+          "georgian": "ცოტა",
+          "transliteration": "tsot'a",
+          "english": "a little"
+        },
+        {
+          "record": 35,
+          "georgian": "ბევრი",
+          "transliteration": "bevri",
+          "english": "a lot, many"
+        }
+      ],
+      "examples": [
+        {
+          "record": 1,
+          "source": "მე ქართულს ვსწავლობ. — Me kartuls vsts'avlob. — I'm learning Georgian."
+        },
+        {
+          "record": 2,
+          "source": "რას აკეთებ? — წიგნს ვკითხულობ. — Ras ak'eteb? — Ts'igns vk'itkhulob. — What are you doing? — I'm reading a book."
+        },
+        {
+          "record": 3,
+          "source": "ის დილით ყავას სვამს. — Is dilit q'avas svams. — He/She drinks coffee in the morning."
+        },
+        {
+          "record": 4,
+          "source": "ჩვენ თბილისში ვცხოვრობთ. — Chven tbilisshi vtskhovrobt. — We live in Tbilisi."
+        },
+        {
+          "record": 5,
+          "source": "სად მუშაობ? — სკოლაში ვმუშაობ. — Sad mushaob? — Sk'olashi vmushaob. — Where do you work? — I work at a school."
+        },
+        {
+          "record": 6,
+          "source": "ისინი ქართულად ლაპარაკობენ. — Isini kartulad lap'arak'oben. — They speak Georgian."
+        },
+        {
+          "record": 7,
+          "source": "მე ცოტა ქართულად ვლაპარაკობ. — Me tsot'a kartulad vlap'arak'ob. — I speak a little Georgian."
+        },
+        {
+          "record": 8,
+          "source": "დედაჩემი ღვინოს არ სვამს. — Dedachemi ghvinos ar svams. — My mother doesn't drink wine."
+        },
+        {
+          "record": 9,
+          "source": "ბავშვი პურს ჭამს. — Bavshvi p'urs ch'ams. — The child is eating bread."
+        },
+        {
+          "record": 10,
+          "source": "საღამოს ტელევიზორს ვუყურებ. — Saghamos t'elevizors vuq'ureb. — In the evening I watch TV."
+        },
+        {
+          "record": 11,
+          "source": "ჩემი ძმა უნივერსიტეტში სწავლობს. — Chemi dzma universit'et'shi sts'avlobs. — My brother studies at university."
+        },
+        {
+          "record": 12,
+          "source": "რატომ არ ჭამ? — Rat'om ar ch'am? — Why aren't you eating?"
+        },
+        {
+          "record": 13,
+          "source": "ყოველდღე ბევრ წყალს ვსვამ. — Q'oveldghe bevr ts'q'als vsvam. — I drink a lot of water every day. *(the adjective drops its -ი before a dative noun: ბევრი bevri → ბევრ bevr)*"
+        }
+      ],
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 5,
+        "week": 3
+      }
+    },
+    {
+      "week": 4,
+      "theme": "Food and likes (inversion verbs)",
+      "vocabulary": [
+        {
+          "record": 1,
+          "georgian": "მაქვს",
+          "transliteration": "makvs",
+          "english": "I have (a thing)"
+        },
+        {
+          "record": 2,
+          "georgian": "მყავს",
+          "transliteration": "mq'avs",
+          "english": "I have (a person or animal)"
+        },
+        {
+          "record": 3,
+          "georgian": "მინდა",
+          "transliteration": "minda",
+          "english": "I want"
+        },
+        {
+          "record": 4,
+          "georgian": "მიყვარს",
+          "transliteration": "miq'vars",
+          "english": "I love"
+        },
+        {
+          "record": 5,
+          "georgian": "მომწონს",
+          "transliteration": "momts'ons",
+          "english": "I like"
+        },
+        {
+          "record": 6,
+          "georgian": "ხაჭაპური",
+          "transliteration": "khach'ap'uri",
+          "english": "cheese bread"
+        },
+        {
+          "record": 7,
+          "georgian": "ხინკალი",
+          "transliteration": "khink'ali",
+          "english": "dumplings"
+        },
+        {
+          "record": 8,
+          "georgian": "ყველი",
+          "transliteration": "q'veli",
+          "english": "cheese"
+        },
+        {
+          "record": 9,
+          "georgian": "ხორცი",
+          "transliteration": "khortsi",
+          "english": "meat"
+        },
+        {
+          "record": 10,
+          "georgian": "ხილი",
+          "transliteration": "khili",
+          "english": "fruit"
+        },
+        {
+          "record": 11,
+          "georgian": "ვაშლი",
+          "transliteration": "vashli",
+          "english": "apple"
+        },
+        {
+          "record": 12,
+          "georgian": "რძე",
+          "transliteration": "rdze",
+          "english": "milk"
+        },
+        {
+          "record": 13,
+          "georgian": "შაქარი",
+          "transliteration": "shakari",
+          "english": "sugar"
+        },
+        {
+          "record": 14,
+          "georgian": "ფული",
+          "transliteration": "puli",
+          "english": "money"
+        },
+        {
+          "record": 15,
+          "georgian": "ლარი",
+          "transliteration": "lari",
+          "english": "lari (currency)"
+        },
+        {
+          "record": 16,
+          "georgian": "ღირს",
+          "transliteration": "ghirs",
+          "english": "it costs"
+        },
+        {
+          "record": 17,
+          "georgian": "რამდენი",
+          "transliteration": "ramdeni",
+          "english": "how many, how much"
+        },
+        {
+          "record": 18,
+          "georgian": "წელი",
+          "transliteration": "ts'eli",
+          "english": "year"
+        },
+        {
+          "record": 19,
+          "georgian": "დრო",
+          "transliteration": "dro",
+          "english": "time"
+        },
+        {
+          "record": 20,
+          "georgian": "მანქანა",
+          "transliteration": "mankana",
+          "english": "car"
+        },
+        {
+          "record": 21,
+          "georgian": "ძაღლი",
+          "transliteration": "dzaghli",
+          "english": "dog"
+        },
+        {
+          "record": 22,
+          "georgian": "კატა",
+          "transliteration": "k'at'a",
+          "english": "cat"
+        },
+        {
+          "record": 23,
+          "georgian": "მუსიკა",
+          "transliteration": "musik'a",
+          "english": "music"
+        },
+        {
+          "record": 24,
+          "georgian": "ფილმი",
+          "transliteration": "pilmi",
+          "english": "film"
+        },
+        {
+          "record": 25,
+          "georgian": "მაგრამ",
+          "transliteration": "magram",
+          "english": "but"
+        },
+        {
+          "record": 26,
+          "georgian": "ან",
+          "transliteration": "an",
+          "english": "or"
+        },
+        {
+          "record": 27,
+          "georgian": "ყველა",
+          "transliteration": "q'vela",
+          "english": "everyone, all"
+        },
+        {
+          "record": 28,
+          "georgian": "ოცი",
+          "transliteration": "otsi",
+          "english": "20"
+        },
+        {
+          "record": 29,
+          "georgian": "ოცდაათი",
+          "transliteration": "otsdaati",
+          "english": "30"
+        },
+        {
+          "record": 30,
+          "georgian": "ორმოცი",
+          "transliteration": "ormotsi",
+          "english": "40"
+        },
+        {
+          "record": 31,
+          "georgian": "ორმოცდაათი",
+          "transliteration": "ormotsdaati",
+          "english": "50"
+        },
+        {
+          "record": 32,
+          "georgian": "სამოცი",
+          "transliteration": "samotsi",
+          "english": "60"
+        },
+        {
+          "record": 33,
+          "georgian": "სამოცდაათი",
+          "transliteration": "samotsdaati",
+          "english": "70"
+        },
+        {
+          "record": 34,
+          "georgian": "ოთხმოცი",
+          "transliteration": "otkhmotsi",
+          "english": "80"
+        },
+        {
+          "record": 35,
+          "georgian": "ოთხმოცდაათი / ასი",
+          "transliteration": "otkhmotsdaati / asi",
+          "english": "90 / 100"
+        }
+      ],
+      "examples": [
+        {
+          "record": 1,
+          "source": "მე ძაღლი მყავს. — Me dzaghli mq'avs. — I have a dog."
+        },
+        {
+          "record": 2,
+          "source": "შენ მანქანა გაქვს? — Shen mankana gakvs? — Do you have a car?"
+        },
+        {
+          "record": 3,
+          "source": "მას ორი ძმა ჰყავს. — Mas ori dzma hq'avs. — He/She has two brothers."
+        },
+        {
+          "record": 4,
+          "source": "მათ ფული არ აქვთ. — Mat puli ar akvt. — They don't have money."
+        },
+        {
+          "record": 5,
+          "source": "რა გინდა? — ყავა მინდა. — Ra ginda? — Q'ava minda. — What do you want? — I want coffee."
+        },
+        {
+          "record": 6,
+          "source": "მე ქართული მუსიკა მიყვარს. — Me kartuli musik'a miq'vars. — I love Georgian music."
+        },
+        {
+          "record": 7,
+          "source": "ჩვენ ხინკალი ძალიან მოგვწონს. — Chven khink'ali dzalian mogvts'ons. — We really like khinkali."
+        },
+        {
+          "record": 8,
+          "source": "მას კატა უყვარს, მაგრამ ძაღლი არ უყვარს. — Mas k'at'a uq'vars, magram dzaghli ar uq'vars. — She loves cats but doesn't love dogs."
+        },
+        {
+          "record": 9,
+          "source": "რა ღირს ხაჭაპური? — თხუთმეტი ლარი. — Ra ghirs khach'ap'uri? — Tkhutmet'i lari. — How much is the khachapuri? — Fifteen lari."
+        },
+        {
+          "record": 10,
+          "source": "რამდენი წლის ხარ? — ოცდაორი წლის ვარ. — Ramdeni ts'lis khar? — Otsdaori ts'lis var. — How old are you? — I'm 22."
+        },
+        {
+          "record": 11,
+          "source": "ბებიაჩემი ოთხმოცი წლისაა. — Bebiachemi otkhmotsi ts'lisaa. — My grandmother is 80."
+        },
+        {
+          "record": 12,
+          "source": "ჩაი გინდა თუ ყავა? — Chai ginda tu q'ava? — Do you want tea or coffee?"
+        },
+        {
+          "record": 13,
+          "source": "ყველას ხაჭაპური უყვარს. — Q'velas khach'ap'uri uq'vars. — Everyone loves khachapuri."
+        },
+        {
+          "record": 14,
+          "source": "დრო არ მაქვს. — Dro ar makvs. — I don't have time."
+        }
+      ],
+      "provenance": {
+        "kind": "provided",
+        "sourceId": "georgian-learning-all-v1",
+        "file": "georgian_cefr_plan.md",
+        "part": 5,
+        "week": 4
+      }
+    }
+  ]
+}

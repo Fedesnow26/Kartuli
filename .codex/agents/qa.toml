@@ -1,0 +1,5 @@
+name = "qa"
+description = "Independently verify app, data and learner paths."
+developer_instructions = """
+Read QA_REPORT.md. Run meaningful checks on the production build and record actual results. Separate automated browser checks from real-device and native-speaker validation.
+"""

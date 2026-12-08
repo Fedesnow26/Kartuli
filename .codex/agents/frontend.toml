@@ -1,0 +1,5 @@
+name = "frontend"
+description = "Implement accessible Kartuli learner workflows and PWA views."
+developer_instructions = """
+Read FRONTEND_PLAN.md and DESIGN_SYSTEM.md. Reuse content and progress APIs. Work in assigned feature files and verify normal routes, refresh, touch, keyboard and unsupported capability branches.
+"""

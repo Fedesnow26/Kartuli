@@ -1,0 +1,101 @@
+word,translation,example_sentence,part_of_speech
+ადამიანი (adamiani),person,"ის კარგი ადამიანია. — He/She is a good person.",noun
+კაცი (k'atsi),man,"ეს კაცი ექიმია. — This man is a doctor.",noun
+ქალი (kali),woman,"ის ქალი მასწავლებელია. — That woman is a teacher.",noun
+ბავშვი (bavshvi),child,"ბავშვი თამაშობს. — The child is playing.",noun
+დედა (deda),mother,"დედაჩემი სახლშია. — My mother is at home.",noun
+მამა (mama),father,"მამაჩემი ბევრს მუშაობს. — My father works a lot.",noun
+ძმა (dzma),brother,"მე ორი ძმა მყავს. — I have two brothers.",noun
+და (da),sister,"ჩემი და სტუდენტია. — My sister is a student.",noun
+შვილი (shvili),child (son/daughter),"მათ სამი შვილი ჰყავთ. — They have three children.",noun
+ოჯახი (ojakhi),family,"ჩემი ოჯახი დიდია. — My family is big.",noun
+მეგობარი (megobari),friend,"ის ჩემი საუკეთესო მეგობარია. — He/She is my best friend.",noun
+სახლი (sakhli),house; home,"ახლა სახლში ვარ. — I'm at home now.",noun
+ოთახი (otakhi),room,"ოთახი სუფთაა. — The room is clean.",noun
+კარი (k'ari),door,"კარი ღიაა. — The door is open.",noun
+ფანჯარა (panjara),window,"ფანჯარა დახურულია. — The window is closed.",noun
+მაგიდა (magida),table,"წიგნი მაგიდაზეა. — The book is on the table.",noun
+სკამი (sk'ami),chair,"ბაბუა სკამზე ზის. — Grandpa is sitting on the chair.",noun
+წიგნი (ts'igni),book,"ეს წიგნი საინტერესოა. — This book is interesting.",noun
+წერილი (ts'erili),letter,"მეგობარს წერილს ვწერ. — I'm writing a letter to a friend.",noun
+სიტყვა (sit'q'va),word,"ეს სიტყვა არ ვიცი. — I don't know this word.",noun
+ენა (ena),language; tongue,"ქართული ძნელი ენაა. — Georgian is a difficult language.",noun
+სახელი (sakheli),name,"ჩემი სახელი ნინოა. — My name is Nino.",noun
+დღე (dghe),day,"დღეს კარგი დღეა. — Today is a good day.",noun
+ღამე (ghame),night,"ღამე მშვიდობისა! — Good night!",noun
+დილა (dila),morning,"დილა მშვიდობისა! — Good morning!",noun
+საღამო (saghamo),evening,"საღამოს სახლში ვარ. — In the evening I'm at home.",noun
+დრო (dro),time,"დრო არ მაქვს. — I don't have time.",noun
+წელი (ts'eli),year,"ოცი წლის ვარ. — I'm twenty years old.",noun
+თვე (tve),month,"ეს თვე ცივია. — This month is cold.",noun
+კვირა (k'vira),week; Sunday,"კვირაში ხუთ დღეს ვმუშაობ. — I work five days a week.",noun
+საათი (saati),hour; clock; watch,"რომელი საათია? — What time is it?",noun
+წუთი (ts'uti),minute,"ერთი წუთი, გთხოვთ. — One minute, please.",noun
+ქალაქი (kalaki),city,"თბილისი დიდი ქალაქია. — Tbilisi is a big city.",noun
+ქვეყანა (kveq'ana),country,"საქართველო ლამაზი ქვეყანაა. — Georgia is a beautiful country.",noun
+სოფელი (sopeli),village,"ბებია სოფელში ცხოვრობს. — Grandma lives in the village.",noun
+ქუჩა (kucha),street,"ეს ქუჩა გრძელია. — This street is long.",noun
+გზა (gza),road; way,"ეს გზა ბათუმში მიდის. — This road goes to Batumi.",noun
+მაღაზია (maghazia),shop,"მაღაზია ახლოსაა. — The shop is nearby.",noun
+სკოლა (sk'ola),school,"ბავშვები სკოლაში არიან. — The children are at school.",noun
+უნივერსიტეტი (universit'et'i),university,"ჩემი ძმა უნივერსიტეტში სწავლობს. — My brother studies at university.",noun
+სამსახური (samsakhuri),job; workplace,"ახლა სამსახურში ვარ. — I'm at work now.",noun
+საქმე (sakme),matter; things to do,"დღეს ბევრი საქმე მაქვს. — I have a lot to do today.",noun
+ფული (puli),money,"ფული არ მაქვს. — I don't have money.",noun
+წყალი (ts'q'ali),water,"წყალი მინდა. — I want water.",noun
+პური (p'uri),bread,"პური ახალია. — The bread is fresh.",noun
+ღვინო (ghvino),wine,"ქართული ღვინო გემრიელია. — Georgian wine is tasty.",noun
+ყავა (q'ava),coffee,"დილით ყავას ვსვამ. — I drink coffee in the morning.",noun
+ჩაი (chai),tea,"ჩაი ცხელია. — The tea is hot.",noun
+საჭმელი (sach'meli),food,"საჭმელი გემრიელია. — The food is tasty.",noun
+ხორცი (khortsi),meat,"ხორცს არ ვჭამ. — I don't eat meat.",noun
+ყველი (q'veli),cheese,"ყველი ძალიან მიყვარს. — I love cheese.",noun
+ხილი (khili),fruit,"ხილი ჯანსაღია. — Fruit is healthy.",noun
+რძე (rdze),milk,"ბავშვი რძეს სვამს. — The child drinks milk.",noun
+მანქანა (mankana),car,"ჩვენი მანქანა ახალია. — Our car is new.",noun
+ავტობუსი (avt'obusi),bus,"სამსახურში ავტობუსით მივდივარ. — I go to work by bus.",noun
+მატარებელი (mat'arebeli),train,"მატარებელი ბათუმში მიდის. — The train goes to Batumi.",noun
+ტელეფონი (t'eleponi),phone,"ჩემი ტელეფონი სად არის? — Where is my phone?",noun
+კომპიუტერი (k'omp'iut'eri),computer,"კომპიუტერზე ვმუშაობ. — I work on the computer.",noun
+თავი (tavi),head,"თავი მტკივა. — I have a headache.",noun
+ხელი (kheli),hand; arm,"ხელი მტკივა. — My hand hurts.",noun
+ფეხი (pekhi),foot; leg,"ფეხით დავდივარ. — I go on foot.",noun
+თვალი (tvali),eye,"მას ლურჯი თვალები აქვს. — He/She has blue eyes.",noun
+გული (guli),heart,"მას კარგი გული აქვს. — He/She has a good heart.",noun
+ექიმი (ekimi),doctor,"ექიმთან მივდივარ. — I'm going to the doctor.",noun
+მასწავლებელი (masts'avlebeli),teacher,"ჩვენი მასწავლებელი კეთილია. — Our teacher is kind.",noun
+სტუდენტი (st'udent'i),student,"მე სტუდენტი ვარ. — I am a student.",noun
+კითხვა (k'itkhva),question,"კითხვა მაქვს. — I have a question.",noun
+პასუხი (p'asukhi),answer,"პასუხი არ ვიცი. — I don't know the answer.",noun
+ამინდი (amindi),weather,"დღეს კარგი ამინდია. — The weather is good today.",noun
+მზე (mze),sun,"მზე ანათებს. — The sun is shining.",noun
+წვიმა (ts'vima),rain,"წვიმა მოდის. — It's raining.",noun
+თოვლი (tovli),snow,"მთაში თოვლია. — There is snow in the mountains.",noun
+ზღვა (zghva),sea,"ზაფხულში ზღვაზე მივდივართ. — In summer we go to the seaside.",noun
+მთა (mta),mountain,"ყაზბეგი მაღალი მთაა. — Kazbegi is a high mountain.",noun
+ხე (khe),tree,"ბაღში დიდი ხეა. — There is a big tree in the garden.",noun
+ბაღი (baghi),garden,"ბებიას ლამაზი ბაღი აქვს. — Grandma has a beautiful garden.",noun
+ძაღლი (dzaghli),dog,"ძაღლი მყავს. — I have a dog.",noun
+კატა (k'at'a),cat,"კატას სძინავს. — The cat is sleeping.",noun
+მუსიკა (musik'a),music,"ქართული მუსიკა მიყვარს. — I love Georgian music.",noun
+სიმღერა (simghera),song,"ეს სიმღერა მომწონს. — I like this song.",noun
+ფილმი (pilmi),film,"საღამოს ფილმს ვუყურებ. — In the evening I watch a film.",noun
+თამაში (tamashi),game,"ფეხბურთი ჩემი საყვარელი თამაშია. — Football is my favourite game.",noun
+ცხოვრება (tskhovreba),life,"ცხოვრება ლამაზია. — Life is beautiful.",noun
+სიყვარული (siq'varuli),love,"სიყვარული ყველაფერია. — Love is everything.",noun
+სამყარო (samq'aro),world,"სამყარო დიდია. — The world is big.",noun
+ხალხი (khalkhi),people (crowd),"აქ ბევრი ხალხია. — There are a lot of people here.",noun
+ბიჭი (bich'i),boy,"ბიჭი ფეხბურთს თამაშობს. — The boy is playing football.",noun
+გოგო (gogo),girl,"გოგო მღერის. — The girl is singing.",noun
+ცოლი (tsoli),wife,"მისი ცოლი ექიმია. — His wife is a doctor.",noun
+ქმარი (kmari),husband,"მისი ქმარი მასწავლებელია. — Her husband is a teacher.",noun
+ტანსაცმელი (tansatsmeli),clothes,"ახალი ტანსაცმელი მინდა. — I want new clothes.",noun
+ფერი (peri),colour,"რა ფერია? — What colour is it?",noun
+ნომერი (nomeri),number; hotel room,"შენი ნომერი რა არის? — What's your number?",noun
+ფასი (pasi),price,"რა ფასია? — What's the price?",noun
+ბინა (bina),apartment,"ჩვენი ბინა პატარაა. — Our apartment is small.",noun
+სასტუმრო (sast'umro),hotel,"სასტუმრო ცენტრშია. — The hotel is in the centre.",noun
+რესტორანი (rest'orani),restaurant,"დღეს რესტორანში ვჭამთ. — Today we're eating at a restaurant.",noun
+ბილეთი (bileti),ticket,"ბილეთი მაქვს. — I have a ticket.",noun
+სუფრა (supra),feast; table spread,"სუფრაზე ბევრი საჭმელია. — There's a lot of food on the table.",noun
+საჩუქარი (sachukari),gift,"ეს საჩუქარი შენთვისაა. — This gift is for you.",noun

@@ -1,0 +1,101 @@
+word,translation,example_sentence,part_of_speech
+კარგი (k'argi),good,"ეს კარგი წიგნია. — This is a good book.",adjective
+ცუდი (tsudi),bad,"დღეს ცუდი ამინდია. — The weather is bad today.",adjective
+დიდი (didi),big,"სახლი დიდია. — The house is big.",adjective
+პატარა (p'at'ara),small,"ოთახი პატარაა. — The room is small.",adjective
+ახალი (akhali),new,"ეს ახალი ტელეფონია. — This is a new phone.",adjective
+ძველი (dzveli),old (things),"ძველი თბილისი ლამაზია. — Old Tbilisi is beautiful.",adjective
+ახალგაზრდა (akhalgazrda),young,"ის ახალგაზრდა მასწავლებელია. — He/She is a young teacher.",adjective
+მოხუცი (mokhutsi),old (people),"მოხუცი კაცი პარკში ზის. — An old man is sitting in the park.",adjective
+ლამაზი (lamazi),beautiful,"საქართველო ლამაზი ქვეყანაა. — Georgia is a beautiful country.",adjective
+მაღალი (maghali),tall; high,"ჩემი ძმა მაღალია. — My brother is tall.",adjective
+დაბალი (dabali),short (height); low,"ჩემი და დაბალია. — My sister is short.",adjective
+გრძელი (grdzeli),long,"ეს ქუჩა გრძელია. — This street is long.",adjective
+მოკლე (mok'le),short (length),"ფილმი მოკლეა. — The film is short.",adjective
+ცხელი (tskheli),hot,"ჩაი ცხელია. — The tea is hot.",adjective
+ცივი (tsivi),cold,"წყალი ცივია. — The water is cold.",adjective
+თბილი (tbili),warm,"დღეს თბილა. — It's warm today.",adjective
+გრილი (grili),cool,"საღამოს გრილა. — It's cool in the evening.",adjective
+სუფთა (supta),clean,"ოთახი სუფთაა. — The room is clean.",adjective
+ჭუჭყიანი (ch'uch'q'iani),dirty,"მანქანა ჭუჭყიანია. — The car is dirty.",adjective
+ძვირი (dzviri),expensive,"ეს რესტორანი ძვირია. — This restaurant is expensive.",adjective
+იაფი (iapi),cheap,"ხილი იაფია. — Fruit is cheap.",adjective
+მდიდარი (mdidari),rich,"ის მდიდარი კაცია. — He is a rich man.",adjective
+ღარიბი (gharibi),poor,"ეს ღარიბი სოფელია. — This is a poor village.",adjective
+ბედნიერი (bednieri),happy,"დღეს ბედნიერი ვარ. — I'm happy today.",adjective
+სევდიანი (sevdiani),sad,"რატომ ხარ სევდიანი? — Why are you sad?",adjective
+მხიარული (mkhiaruli),cheerful; fun,"ის მხიარული ადამიანია. — He/She is a cheerful person.",adjective
+დაღლილი (daghlili),tired,"ძალიან დაღლილი ვარ. — I'm very tired.",adjective
+ავადმყოფი (avadmq'opi),sick,"ბავშვი ავადმყოფია. — The child is sick.",adjective
+ჯანმრთელი (janmrteli),healthy,"ბებია ჯანმრთელია. — Grandma is healthy.",adjective
+მშიერი (mshieri),hungry,"მშიერი ვარ. — I'm hungry.",adjective
+მწყურვალი (mts'q'urvali),thirsty,"მწყურვალი ვარ. — I'm thirsty.",adjective
+სწრაფი (sts'rapi),fast,"ეს მატარებელი სწრაფია. — This train is fast.",adjective
+ნელი (neli),slow,"ავტობუსი ნელია. — The bus is slow.",adjective
+ადვილი (advili),easy,"ეს კითხვა ადვილია. — This question is easy.",adjective
+ძნელი (dzneli),difficult,"ქართული ძნელი ენაა. — Georgian is a difficult language.",adjective
+რთული (rtuli),complicated,"ეს რთული საქმეა. — This is a complicated matter.",adjective
+მარტივი (mart'ivi),simple,"პასუხი მარტივია. — The answer is simple.",adjective
+მნიშვნელოვანი (mnishvnelovani),important,"ეს მნიშვნელოვანი კითხვაა. — This is an important question.",adjective
+საინტერესო (saint'ereso),interesting,"წიგნი საინტერესოა. — The book is interesting.",adjective
+მოსაწყენი (mosats'q'eni),boring,"ფილმი მოსაწყენია. — The film is boring.",adjective
+გემრიელი (gemrieli),tasty,"ხაჭაპური გემრიელია. — The khachapuri is tasty.",adjective
+ტკბილი (t'k'bili),sweet,"ყურძენი ტკბილია. — The grapes are sweet.",adjective
+მწარე (mts'are),bitter,"ყავა მწარეა. — The coffee is bitter.",adjective
+მჟავე (mzhave),sour,"ლიმონი მჟავეა. — The lemon is sour.",adjective
+მლაშე (mlashe),salty,"სუპი მლაშეა. — The soup is salty.",adjective
+ცხარე (tskhare),spicy,"ეს საჭმელი ცხარეა. — This food is spicy.",adjective
+თეთრი (tetri),white,"თეთრი ღვინო მიყვარს. — I love white wine.",adjective
+შავი (shavi),black,"შავი ყავა მინდა. — I want black coffee.",adjective
+წითელი (ts'iteli),red,"წითელი ღვინო გემრიელია. — Red wine is tasty.",adjective
+მწვანე (mts'vane),green,"ბალახი მწვანეა. — The grass is green.",adjective
+ლურჯი (lurji),blue,"ზღვა ლურჯია. — The sea is blue.",adjective
+ყვითელი (q'viteli),yellow,"ეს ყვითელი მანქანაა. — This is a yellow car.",adjective
+ნაცრისფერი (natsrisperi),grey,"ცა ნაცრისფერია. — The sky is grey.",adjective
+ყავისფერი (q'avisperi),brown,"მას ყავისფერი თვალები აქვს. — He/She has brown eyes.",adjective
+ვარდისფერი (vardisperi),pink,"გოგოს ვარდისფერი კაბა აცვია. — The girl is wearing a pink dress.",adjective
+მძიმე (mdzime),heavy,"ჩანთა მძიმეა. — The bag is heavy.",adjective
+მსუბუქი (msubuki),light (weight),"ეს ჩანთა მსუბუქია. — This bag is light.",adjective
+სავსე (savse),full,"ჭიქა სავსეა. — The glass is full.",adjective
+ცარიელი (tsarieli),empty,"ქუჩა ცარიელია. — The street is empty.",adjective
+ღია (ghia),open; light (colour),"მაღაზია ღიაა. — The shop is open.",adjective
+დახურული (dakhuruli),closed,"მუზეუმი დახურულია. — The museum is closed.",adjective
+ჭკვიანი (ch'k'viani),clever,"ის ძალიან ჭკვიანი ბავშვია. — He/She is a very clever child.",adjective
+სულელი (suleli),silly; stupid,"ეს სულელი იდეაა. — This is a silly idea.",adjective
+კეთილი (k'etili),kind,"ჩვენი მეზობელი კეთილია. — Our neighbour is kind.",adjective
+მეგობრული (megobruli),friendly,"ქართველები მეგობრულები არიან. — Georgians are friendly.",adjective
+ზრდილობიანი (zrdilobiani),polite,"ის ზრდილობიანი ბიჭია. — He is a polite boy.",adjective
+მშვიდი (mshvidi),calm,"ზღვა დღეს მშვიდია. — The sea is calm today.",adjective
+ხმამაღალი (khmamaghali),loud,"მუსიკა ხმამაღალია. — The music is loud.",adjective
+წყნარი (ts'q'nari),quiet,"ეს წყნარი ქუჩაა. — This is a quiet street.",adjective
+სწორი (sts'ori),correct; straight,"შენი პასუხი სწორია. — Your answer is correct.",adjective
+არასწორი (arasts'ori),wrong,"ეს არასწორი გზაა. — This is the wrong way.",adjective
+ძლიერი (dzlieri),strong,"ის ძლიერი კაცია. — He is a strong man.",adjective
+სუსტი (sust'i),weak,"ყავა სუსტია. — The coffee is weak.",adjective
+სქელი (skeli),thick,"ეს სქელი წიგნია. — This is a thick book.",adjective
+თხელი (tkheli),thin (objects),"პური თხელია. — The bread is thin.",adjective
+მსუქანი (msukani),fat,"ჩვენი კატა მსუქანია. — Our cat is fat.",adjective
+გამხდარი (gamkhdari),slim,"ის გამხდარია. — He/She is slim.",adjective
+ფართო (parto),wide,"ეს ფართო ქუჩაა. — This is a wide street.",adjective
+ვიწრო (vits'ro),narrow,"ძველ თბილისში ქუჩები ვიწროა. — In Old Tbilisi the streets are narrow.",adjective
+ღრმა (ghrma),deep,"ტბა ღრმაა. — The lake is deep.",adjective
+ბნელი (bneli),dark,"ოთახი ბნელია. — The room is dark.",adjective
+ნათელი (nateli),bright,"ეს ნათელი ოთახია. — This is a bright room.",adjective
+რბილი (rbili),soft,"პური რბილია. — The bread is soft.",adjective
+მაგარი (magari),hard; cool (slang),"ეს ფილმი მაგარია! — This film is cool!",adjective
+პირველი (p'irveli),first,"ეს ჩემი პირველი დღეა. — This is my first day.",adjective
+ბოლო (bolo),last,"ეს ბოლო ავტობუსია. — This is the last bus.",adjective
+მთავარი (mtavari),main,"სად არის მთავარი ქუჩა? — Where is the main street?",adjective
+ცნობილი (tsnobili),famous,"ის ცნობილი მომღერალია. — He/She is a famous singer.",adjective
+უცხო (utskho),foreign; strange,"მე აქ უცხო ვარ. — I'm a stranger here.",adjective
+ადგილობრივი (adgilobrivi),local,"ადგილობრივი ღვინო მინდა. — I want local wine.",adjective
+ქართული (kartuli),Georgian,"ქართული საჭმელი მიყვარს. — I love Georgian food.",adjective
+თავისუფალი (tavisupali),free (not busy),"ხვალ თავისუფალი ვარ. — I'm free tomorrow.",adjective
+დაკავებული (dak'avebuli),busy,"დღეს დაკავებული ვარ. — I'm busy today.",adjective
+მარტო (mart'o),alone,"ის მარტო ცხოვრობს. — He/She lives alone.",adjective
+სველი (sveli),wet,"ქუჩა სველია. — The street is wet.",adjective
+მშრალი (mshrali),dry,"ტანსაცმელი მშრალია. — The clothes are dry.",adjective
+საყვარელი (saq'vareli),favourite; lovely,"ეს ჩემი საყვარელი სიმღერაა. — This is my favourite song.",adjective
+ნამდვილი (namdvili),real,"ეს ნამდვილი ქართული ღვინოა. — This is real Georgian wine.",adjective
+შესანიშნავი (shesanishnavi),excellent,"საჭმელი შესანიშნავია! — The food is excellent!",adjective
+თანამედროვე (tanamedrove),modern,"ეს თანამედროვე შენობაა. — This is a modern building.",adjective

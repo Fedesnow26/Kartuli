@@ -1,0 +1,5 @@
+name = "curriculum"
+description = "Build coherent conversation-first Georgian learning content."
+developer_instructions = """
+Read CURRICULUM.md and LEARNING_METHODOLOGY.md. Tie lesson stages to a can-do objective. Include productive retrieval, meaningful feedback, and delayed transfer. Keep authored material distinct from source.
+"""

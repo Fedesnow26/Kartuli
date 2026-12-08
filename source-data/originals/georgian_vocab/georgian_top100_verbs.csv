@@ -1,0 +1,101 @@
+word,translation,example_sentence,part_of_speech
+ყოფნა (q'opna),to be,"მე სახლში ვარ. — I'm at home.",verb
+ქონა (kona),to have (a thing),"მე მანქანა მაქვს. — I have a car.",verb
+ყოლა (q'ola),to have (a person or animal),"მე ორი ძმა მყავს. — I have two brothers.",verb
+კეთება (k'eteba),to do; to make,"რას აკეთებ? — What are you doing?",verb
+თქმა (tkma),to say,"რას ამბობ? — What are you saying?",verb
+ლაპარაკი (lap'arak'i),to speak,"ცოტა ქართულად ვლაპარაკობ. — I speak a little Georgian.",verb
+ცოდნა (tsodna),to know (a fact),"ეს არ ვიცი. — I don't know this.",verb
+ცნობა (tsnoba),to know (a person); to recognise,"ამ კაცს ვიცნობ. — I know this man.",verb
+ნდომა (ndoma),to want,"ყავა მინდა. — I want coffee.",verb
+სიყვარული (siq'varuli),to love,"შენ მიყვარხარ. — I love you.",verb
+მოწონება (mots'oneba),to like,"ეს ქალაქი მომწონს. — I like this city.",verb
+სვლა (svla),to go,"სამსახურში მივდივარ. — I'm going to work.",verb
+მოსვლა (mosvla),to come,"ის ხვალ მოდის. — He/She is coming tomorrow.",verb
+წასვლა (ts'asvla),to leave; to go away,"ხვალ წავალ. — I'll leave tomorrow.",verb
+დაბრუნება (dabruneba),to return,"საღამოს სახლში ვბრუნდები. — I return home in the evening.",verb
+შესვლა (shesvla),to enter,"შემოდით, გთხოვთ! — Come in, please!",verb
+გასვლა (gasvla),to go out,"ის გარეთ გადის. — He/She is going outside.",verb
+ასვლა (asvla),to go up,"კიბეზე ავდივარ. — I'm going up the stairs.",verb
+ჩასვლა (chasvla),to go down; to arrive (at a place),"ხვალ ბათუმში ჩავდივარ. — Tomorrow I'm going to Batumi.",verb
+სიარული (siaruli),to walk,"ფეხით დავდივარ. — I walk / I go on foot.",verb
+სირბილი (sirbili),to run,"დილით დავრბივარ. — I run in the mornings.",verb
+ცურვა (tsurva),to swim,"ზღვაში ვცურავ. — I'm swimming in the sea.",verb
+ჭამა (ch'ama),to eat,"პურს ვჭამ. — I'm eating bread.",verb
+სმა (sma),to drink,"წყალს ვსვამ. — I'm drinking water.",verb
+წერა (ts'era),to write,"წერილს ვწერ. — I'm writing a letter.",verb
+კითხვა (k'itkhva),to read,"წიგნს ვკითხულობ. — I'm reading a book.",verb
+შეკითხვა (shek'itkhva),to ask (a question),"მასწავლებელს ვეკითხები. — I'm asking the teacher.",verb
+პასუხის გაცემა (p'asukhis gatsema),to answer,"კითხვას ვპასუხობ. — I'm answering the question.",verb
+სწავლა (sts'avla),to study; to learn,"ქართულს ვსწავლობ. — I'm learning Georgian.",verb
+სწავლება (sts'avleba),to teach,"ის ინგლისურს ასწავლის. — He/She teaches English.",verb
+მუშაობა (mushaoba),to work,"ბანკში ვმუშაობ. — I work at a bank.",verb
+ცხოვრება (tskhovreba),to live,"თბილისში ვცხოვრობ. — I live in Tbilisi.",verb
+ხედვა (khedva),to see,"მთას ვხედავ. — I see the mountain.",verb
+ყურება (q'ureba),to watch,"ფილმს ვუყურებ. — I'm watching a film.",verb
+მოსმენა (mosmena),to listen,"მუსიკას ვუსმენ. — I'm listening to music.",verb
+გაგება (gageba),to understand; to hear,"არ მესმის. — I don't understand.",verb
+ფიქრი (pikri),to think,"რას ფიქრობ? — What do you think?",verb
+ხსოვნა (khsovna),to remember,"შენი სახელი მახსოვს. — I remember your name.",verb
+დავიწყება (davits'q'eba),to forget,"დამავიწყდა! — I forgot!",verb
+დაჯერება (dajereba),to believe,"შენი მჯერა. — I believe you.",verb
+შიში (shishi),to be afraid,"ძაღლის მეშინია. — I'm afraid of the dog.",verb
+ძებნა (dzebna),to look for,"სასტუმროს ვეძებ. — I'm looking for a hotel.",verb
+პოვნა (p'ovna),to find,"ტელეფონს ვერ ვპოულობ. — I can't find my phone.",verb
+დაკარგვა (dak'argva),to lose,"გასაღები დავკარგე. — I lost the key.",verb
+მიცემა (mitsema),to give,"მას წიგნს ვაძლევ. — I'm giving him/her a book.",verb
+აღება (agheba),to take,"ფულს ვიღებ. — I'm taking the money.",verb
+მოტანა (mot'ana),to bring,"წყალი მომიტანეთ, გთხოვთ. — Bring me water, please.",verb
+ყიდვა (q'idva),to buy,"პურს ვყიდულობ. — I'm buying bread.",verb
+გაყიდვა (gaq'idva),to sell,"ის ხილს ყიდის. — He/She sells fruit.",verb
+გადახდა (gadakhda),to pay,"ბარათით ვიხდი. — I'm paying by card.",verb
+შეცვლა (shetsvla),to change; to exchange,"ფულს ვცვლი. — I'm exchanging money.",verb
+გახსნა (gakhsna),to open,"ფანჯარას ვხსნი. — I'm opening the window.",verb
+გაღება (gagheba),to open (a door),"კარი გააღე! — Open the door!",verb
+დახურვა (dakhurva),to close,"კარს ვხურავ. — I'm closing the door.",verb
+დაწყება (dats'q'eba),to begin,"გაკვეთილი ცხრაზე იწყება. — The lesson starts at nine.",verb
+დამთავრება (damtavreba),to finish; to end,"ფილმი მთავრდება. — The film is ending.",verb
+დახმარება (dakhmareba),to help,"შეგიძლია დამეხმარო? — Can you help me?",verb
+შეძლება (shedzleba),can; to be able,"ცურვა შემიძლია. — I can swim.",verb
+ცდა (tsda),to try,"ქართულად ლაპარაკს ვცდილობ. — I'm trying to speak Georgian.",verb
+გამოყენება (gamoq'eneba),to use,"ამ ლექსიკონს ვიყენებ. — I use this dictionary.",verb
+ჯდომა (jdoma),to sit (be sitting),"სკამზე ვზივარ. — I'm sitting on the chair.",verb
+დაჯდომა (dajdoma),to sit down,"დაჯექით, გთხოვთ. — Sit down, please.",verb
+დგომა (dgoma),to stand (be standing),"ის კართან დგას. — He/She is standing by the door.",verb
+ადგომა (adgoma),to stand up; to get up,"ადექი! — Get up!",verb
+წოლა (ts'ola),to lie (be lying down),"ბავშვი საწოლში წევს. — The child is lying in bed.",verb
+ძილი (dzili),to sleep,"ბავშვს სძინავს. — The child is sleeping.",verb
+გაღვიძება (gaghvidzeba),to wake up,"შვიდზე ვიღვიძებ. — I wake up at seven.",verb
+დასვენება (dasveneba),to rest,"შაბათს ვისვენებ. — I rest on Saturday.",verb
+ჩაცმა (chatsma),to get dressed,"დილით ვიცვამ. — I get dressed in the morning.",verb
+ბანაობა (banaoba),to bathe,"საღამოს ვბანაობ. — I bathe in the evening.",verb
+გარეცხვა (garetskhva),to wash,"ჭურჭელს ვრეცხავ. — I'm washing the dishes.",verb
+დალაგება (dalageba),to tidy,"ოთახს ვალაგებ. — I'm tidying the room.",verb
+მომზადება (momzadeba),to prepare; to cook,"დედა საჭმელს ამზადებს. — Mum is cooking food.",verb
+თამაში (tamashi),to play,"ბავშვები ეზოში თამაშობენ. — The children are playing in the yard.",verb
+სიმღერა (simghera),to sing,"ის კარგად მღერის. — He/She sings well.",verb
+ცეკვა (tsek'va),to dance,"ის ლამაზად ცეკვავს. — He/She dances beautifully.",verb
+ხატვა (khat'va),to draw,"ბავშვი სახლს ხატავს. — The child is drawing a house.",verb
+ტირილი (t'irili),to cry,"ბავშვი ტირის. — The child is crying.",verb
+სიცილი (sitsili),to laugh,"ის იცინის. — He/She is laughing.",verb
+ღიმილი (ghimili),to smile,"ის იღიმის. — He/She is smiling.",verb
+ლოდინი (lodini),to wait,"ავტობუსს ველოდები. — I'm waiting for the bus.",verb
+დარეკვა (darek'va),to call (phone),"დედას ვურეკავ. — I'm calling Mum.",verb
+გაგზავნა (gagzavna),to send,"წერილს ვგზავნი. — I'm sending a letter.",verb
+შეხვედრა (shekhvedra),to meet,"ხვალ შევხვდეთ! — Let's meet tomorrow!",verb
+გაცნობა (gatsnoba),to get to know; to meet (first time),"სასიამოვნოა თქვენი გაცნობა. — Nice to meet you.",verb
+თხოვნა (tkhovna),to ask for; to request,"დახმარებას გთხოვთ. — I'm asking you for help.",verb
+ჩვენება (chveneba),to show,"მაჩვენე! — Show me!",verb
+თარგმნა (targmna),to translate,"ტექსტს ვთარგმნი. — I'm translating the text.",verb
+გამეორება (gameoreba),to repeat,"გაიმეორეთ, თუ შეიძლება. — Please repeat.",verb
+ჩაწერა (chats'era),to write down,"ნომერს ვიწერ. — I'm writing down the number.",verb
+ტარება (t'areba),to carry; to wear,"ის სათვალეს ატარებს. — He/She wears glasses.",verb
+მართვა (martva),to drive; to manage,"მანქანას ვმართავ. — I'm driving the car.",verb
+გაჩერება (gachereba),to stop,"აქ გააჩერეთ, გთხოვთ. — Stop here, please.",verb
+მოგზაურობა (mogzauroba),to travel,"ზაფხულში ვმოგზაურობ. — I travel in summer.",verb
+ფრენა (prena),to fly,"ჩიტი დაფრინავს. — The bird is flying.",verb
+ჩართვა (chartva),to turn on,"შუქს ვრთავ. — I'm turning on the light.",verb
+გამორთვა (gamortva),to turn off,"ტელეფონი გამორთე! — Turn off the phone!",verb
+ტკენა (t'k'ena),to hurt (be in pain),"თავი მტკივა. — I have a headache.",verb
+დაბადება (dabadeba),to be born,"ის თბილისში დაიბადა. — He/She was born in Tbilisi.",verb
+ქორწინება (korts'ineba),to marry,"ისინი ქორწინდებიან. — They are getting married.",verb

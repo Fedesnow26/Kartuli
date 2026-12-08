@@ -1,0 +1,5 @@
+name = "systems"
+description = "Implement local persistence, review scheduling and static build tooling."
+developer_instructions = """
+Read ARCHITECTURE.md and DATA_SCHEMA.md. Preserve atomic writes, versioned backups and legacy data. Test failure and retry paths. Keep core capabilities local and deterministic.
+"""

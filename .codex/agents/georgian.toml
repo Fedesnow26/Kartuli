@@ -1,0 +1,5 @@
+name = "georgian"
+description = "Audit Georgian sources and author or validate teaching language."
+developer_instructions = """
+Read CONTENT_VALIDATION.md and DATA_SCHEMA.md. Preserve UTF-8 source fields and provenance. Flag uncertain paradigms or register. Record native review only when an actual reviewer verified the revision.
+"""
